@@ -1,0 +1,623 @@
+{
+  "title": "Java Exam Practice",
+  "sections": [
+    {
+      "title": "选择题 (Multiple Choice)",
+      "type": "multiple-choice",
+      "questions": [
+        {
+          "title": "Question 11: Array Declaration",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "`int[] arr = new int[4];`"
+            },
+            {
+              "label": "B",
+              "text": "`int arr[] = {1,2,3};`"
+            },
+            {
+              "label": "C",
+              "text": "`int[4] arr = new int[];`"
+            },
+            {
+              "label": "D",
+              "text": "Both A and B are correct (but B has only 3 elements)"
+            }
+          ],
+          "code": "",
+          "output": "",
+          "answer": "A",
+          "explanation": "- **A**: Creates an array of 4 integers, all initialized to 0. This is correct.\n- **B**: Creates an array with only 3 elements (1, 2, 3), not 4. The question asks for exactly 4 integers.\n- **C**: Invalid syntax. In Java, the size must come after `new int[]`, not before the variable name.\n- **D**: Incorrect because B does not have 4 elements.",
+          "examTip": "Remember array syntax rules: `new int[size]` allocates space for `size` elements. The `{...}` initializer must match the declared size.",
+          "stem": "Which statement correctly declares and initializes an array of 4 integers?",
+          "example": ""
+        },
+        {
+          "title": "Question 12: Assignment vs Comparison",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "Hello"
+            },
+            {
+              "label": "B",
+              "text": "World"
+            },
+            {
+              "label": "C",
+              "text": "Compilation error"
+            },
+            {
+              "label": "D",
+              "text": "No output"
+            }
+          ],
+          "code": "int x = 10;\nif (x = 5) {\n    System.out.println(\"Hello\");\n} else {\n    System.out.println(\"World\");\n}",
+          "output": "",
+          "answer": "C",
+          "explanation": "The condition `x = 5` is an **assignment operation** (`=`), not a comparison (`==`). In Java, you cannot use an `int` value directly in an `if` condition—it requires a `boolean` value. This causes a compilation error: `incompatible types: int cannot be converted to boolean`.",
+          "examTip": "Always use `==` for comparison and `=` for assignment. This is a very common exam trap!",
+          "stem": "What is the programming output?",
+          "example": ""
+        },
+        {
+          "title": "Question 13: While Loop Execution",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "5"
+            },
+            {
+              "label": "B",
+              "text": "4"
+            },
+            {
+              "label": "C",
+              "text": "2"
+            },
+            {
+              "label": "D",
+              "text": "3"
+            }
+          ],
+          "code": "int i = 0;\nwhile (i < 5) {\n    System.out.println(i);\n    i += 2;\n}",
+          "output": "",
+          "answer": "D",
+          "explanation": "- Initial: `i = 0` → condition `0 < 5` → **execute** (1st time) → `i = 2`\n- `i = 2` → condition `2 < 5` → **execute** (2nd time) → `i = 4`\n- `i = 4` → condition `4 < 5` → **execute** (3rd time) → `i = 6`\n- `i = 6` → condition `6 < 5` → false, loop ends\nTotal: 3 executions.",
+          "examTip": "Trace through loop iterations step by step: note the initial value, condition, and update rule.",
+          "stem": "How many times does the following loop execute?",
+          "example": ""
+        },
+        {
+          "title": "Question 14: Floating-Point Literals",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "`float f = 5.0;`"
+            },
+            {
+              "label": "B",
+              "text": "`float f = 5.0f;`"
+            },
+            {
+              "label": "C",
+              "text": "`double d = 5;`"
+            },
+            {
+              "label": "D",
+              "text": "Both B and C"
+            }
+          ],
+          "code": "",
+          "output": "",
+          "answer": "D",
+          "explanation": "- **A**: `5.0` is a `double` literal by default. Cannot assign to `float` without an explicit cast.\n- **B**: The `f` suffix makes `5.0f` a `float` literal. Valid.\n- **C**: An `int` can be implicitly widened to `double`. Valid.\n- **D**: Both B and C are correct.",
+          "examTip": "",
+          "stem": "Which of the following is a valid declaration of a floating-point literal in Java?",
+          "example": ""
+        },
+        {
+          "title": "Question 15: Increment/Decrement Operators",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "8"
+            },
+            {
+              "label": "B",
+              "text": "9"
+            },
+            {
+              "label": "C",
+              "text": "10"
+            },
+            {
+              "label": "D",
+              "text": "11"
+            }
+          ],
+          "code": "int a = 7, b = 3;\nint result = a++ + --b;",
+          "output": "",
+          "answer": "B",
+          "explanation": "- `a++`: **Post-increment** → uses the current value (7) first, then increments `a` to 8\n- `--b`: **Pre-decrement** → decrements `b` from 3 to 2 first, then uses the new value (2)\n- Result: `7 + 2 = 9`",
+          "examTip": "",
+          "stem": "What is the value of result after executing the following code?",
+          "example": ""
+        },
+        {
+          "title": "Question 16: Nested If Statements",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "B C"
+            },
+            {
+              "label": "B",
+              "text": "A C"
+            },
+            {
+              "label": "C",
+              "text": "B"
+            },
+            {
+              "label": "D",
+              "text": "C"
+            }
+          ],
+          "code": "int x = 0;\nif (x == 0)\n    if (x > 0)\n        System.out.println(\"A\");\n    else\n        System.out.println(\"B\");\nSystem.out.println(\"C\");",
+          "output": "",
+          "answer": "A",
+          "explanation": "- `x == 0` is true → enter inner `if`\n- `x > 0` is false (x=0) → execute `else` → print \"B\"\n- After the nested if completes, execute `System.out.println(\"C\")`",
+          "examTip": "Java uses the **dangling else** rule: the `else` belongs to the **closest** `if` statement. Use braces `{}` to avoid confusion.",
+          "stem": "What is printed?",
+          "example": ""
+        },
+        {
+          "title": "Question 17: For Loop Execution",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "3"
+            },
+            {
+              "label": "B",
+              "text": "4"
+            },
+            {
+              "label": "C",
+              "text": "5"
+            },
+            {
+              "label": "D",
+              "text": "10"
+            }
+          ],
+          "code": "for (int i = 0; i < 10; i += 3) {\n    System.out.println(i);\n}",
+          "output": "",
+          "answer": "B",
+          "explanation": "- `i = 0` → `0 < 10` → execute (1st) → `i = 3`\n- `i = 3` → `3 < 10` → execute (2nd) → `i = 6`\n- `i = 6` → `6 < 10` → execute (3rd) → `i = 9`\n- `i = 9` → `9 < 10` → execute (4th) → `i = 12`\n- `i = 12` → `12 < 10` → false, loop ends\nTotal: 4 executions.",
+          "examTip": "Count iterations by tracking the start value, condition check, and increment pattern.",
+          "stem": "How many times does the loop body execute?",
+          "example": ""
+        },
+        {
+          "title": "Question 18: Array Indexing",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "2"
+            },
+            {
+              "label": "B",
+              "text": "3"
+            },
+            {
+              "label": "C",
+              "text": "4"
+            },
+            {
+              "label": "D",
+              "text": "5"
+            }
+          ],
+          "code": "int[] arr = {1, 2, 3, 4, 5};\narr[2] = arr[4] - arr[1];\nSystem.out.println(arr[2]);",
+          "output": "",
+          "answer": "B",
+          "explanation": "- Array indexes start at **0**: `arr[0]=1, arr[1]=2, arr[2]=3, arr[3]=4, arr[4]=5`\n- `arr[4] - arr[1]` = `5 - 2 = 3`\n- `arr[2]` is assigned `3`",
+          "examTip": "Arrays are **0-indexed**. Remember: the first element is at index 0.",
+          "stem": "What is printed?",
+          "example": ""
+        },
+        {
+          "title": "Question 19: Switch Statement",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tue Wed"
+            },
+            {
+              "label": "B",
+              "text": "Tue"
+            },
+            {
+              "label": "C",
+              "text": "Mon Tue Wed"
+            },
+            {
+              "label": "D",
+              "text": "Tue Wed Other"
+            }
+          ],
+          "code": "int day = 2;\nswitch(day) {\n    case 1:\n        System.out.print(\"Mon \");\n    case 2:\n        System.out.print(\"Tue \");\n    case 3:\n        System.out.print(\"Wed \");\n        break;\n    default:\n        System.out.print(\"Other\");\n}",
+          "output": "",
+          "answer": "A",
+          "explanation": "- `day = 2` → matches `case 2` → print \"Tue \"\n- **No break after case 2!** → falls through to `case 3` → print \"Wed \"\n- `case 3` has `break` → exit switch",
+          "examTip": "**Break statements are mandatory** in switch cases to prevent fall-through behavior!",
+          "stem": "What is the output?",
+          "example": ""
+        },
+        {
+          "title": "Question 20: While Loop with Continue",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "6"
+            },
+            {
+              "label": "B",
+              "text": "8"
+            },
+            {
+              "label": "C",
+              "text": "10"
+            },
+            {
+              "label": "D",
+              "text": "12"
+            }
+          ],
+          "code": "int sum = 0, i = 1;\nwhile (i < 5) {\n    sum += i;\n    i++;\n    if (i == 3) continue;\n    sum += i;\n    i++;\n}\nSystem.out.println(sum);",
+          "output": "",
+          "answer": "C",
+          "explanation": "Let's trace step by step:\n| Iteration | sum | i   | sum += i | i++ | i==3?   | sum += i | i++ |\n| --------- | --- | --- | -------- | --- | ------- | -------- | --- |\n| 1         | 0   | 1   | sum=1    | i=2 | No      | sum=3    | i=3 |\n| 2         | 3   | 3   | sum=6    | i=4 | No      | sum=10   | i=5 |\n| 3         | 10  | 5   | -        | -   | 5<5? No | -        | -   |\nFinal sum = 10.",
+          "examTip": "`continue` skips the rest of the current iteration. Trace carefully!",
+          "stem": "What is the final value of sum?",
+          "example": ""
+        },
+        {
+          "title": "Question 21: String Concatenation",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "Result = 5"
+            },
+            {
+              "label": "B",
+              "text": "Result = 23"
+            },
+            {
+              "label": "C",
+              "text": "Result = 5 (with spaces)"
+            },
+            {
+              "label": "D",
+              "text": "Result = 2 + 3"
+            }
+          ],
+          "code": "int a = 2, b = 3;\nSystem.out.println(\"Result = \" + a + b);",
+          "output": "",
+          "answer": "B",
+          "explanation": "- String concatenation is **left-to-right**\n- `\"Result = \" + a` → `\"Result = 2\"` (int converted to string)\n- `\"Result = 2\" + b` → `\"Result = 23\"`",
+          "examTip": "Use parentheses for arithmetic: `\"Result = \" + (a + b)` → `\"Result = 5\"`",
+          "stem": "What is printed?",
+          "example": ""
+        },
+        {
+          "title": "Question 22: Method Overloading Ambiguity",
+          "type": "multiple-choice",
+          "options": [
+            {
+              "label": "A",
+              "text": "int, double"
+            },
+            {
+              "label": "B",
+              "text": "double, int"
+            },
+            {
+              "label": "C",
+              "text": "Compilation error – ambiguous"
+            },
+            {
+              "label": "D",
+              "text": "None, runtime error"
+            }
+          ],
+          "code": "public class Main {\n    static void test(int x, double y) {\n        System.out.println(\"int, double\");\n    }\n    static void test(double x, int y) {\n        System.out.println(\"double, int\");\n    }\n    public static void main(String[] args) {\n        test(5, 5);\n    }\n}",
+          "output": "",
+          "answer": "C",
+          "explanation": "- Both arguments are `int` literals\n- Java could:\n- Widen first `int` to `double` → `test(double, int)`\n- Widen second `int` to `double` → `test(int, double)`\n- **Ambiguous!** Java cannot decide which method to call.",
+          "examTip": "Method overloading requires **unambiguous resolution**. If multiple methods could match through different implicit conversions, it's a compile error.",
+          "stem": "Which method is called?",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "title": "填空题 (Fill-in-the-Blank)",
+      "type": "fill-in",
+      "questions": [
+        {
+          "title": "1. Declare double variable",
+          "type": "fill-in",
+          "options": [],
+          "code": "public class Main {\n    public static void main(String[] args) {\n        ________ price = 19.99;\n        System.out.println(price);\n    }\n}",
+          "output": "",
+          "answer": "double",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "2. While loop condition",
+          "type": "fill-in",
+          "options": [],
+          "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 1;\n        ________ (x <= 5) {\n            System.out.println(x);\n            x++;\n        }\n    }\n}",
+          "output": "",
+          "answer": "while",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "3. Method return",
+          "type": "fill-in",
+          "options": [],
+          "code": "public static int getLength(String s) {\n    ________ s.length();\n}",
+          "output": "",
+          "answer": "return",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "4. Create array",
+          "type": "fill-in",
+          "options": [],
+          "code": "public static void main(String[] args) {\n    int[] arr = ________ int[5];\n    System.out.println(arr.length);\n}",
+          "output": "",
+          "answer": "new",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "5. If even/odd",
+          "type": "fill-in",
+          "options": [],
+          "code": "public class Main {\n    public static void main(String[] args) {\n        int num = 7;\n        if (num % 2 ________ 0)\n            System.out.println(\"Even\");\n        else\n            System.out.println(\"Odd\");\n    }\n}",
+          "output": "",
+          "answer": "==",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "6. Conditional operator",
+          "type": "fill-in",
+          "options": [],
+          "code": "public class Main {\n    public static void main(String[] args) {\n        int score = 85;\n        String grade = (score >= 60) ________ \"Pass\" : \"Fail\";\n        System.out.println(grade);\n    }\n}",
+          "output": "",
+          "answer": "?",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "7. For-each loop",
+          "type": "fill-in",
+          "options": [],
+          "code": "public class Main {\n    public static void main(String[] args) {\n        int[] numbers = {2, 4, 6, 8};\n        int sum = 0;\n        for (int num : ________)\n            sum += num;\n        System.out.println(\"Sum: \" + sum);\n    }\n}",
+          "output": "",
+          "answer": "numbers",
+          "explanation": "",
+          "examTip": "For-each loops are used when you don't need the index, just the element values. Always use the array/collection name after the colon `:`.",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "8. Declare integer variable",
+          "type": "fill-in",
+          "options": [],
+          "code": "__________ score = 100;",
+          "output": "",
+          "answer": "int",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "9. Complete if-else structure",
+          "type": "fill-in",
+          "options": [],
+          "code": "int number = -10;\nif (number > 0) {\n    System.out.println(\"Positive\");\n} __________ (number < 0) {\n    System.out.println(\"Negative\");\n} else {\n    System.out.println(\"Zero\");\n}",
+          "output": "",
+          "answer": "else if",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "10. Complete for loop",
+          "type": "fill-in",
+          "options": [],
+          "code": "int sum = 0;\nfor (int i = 1; i <= 5; __________) {\n    sum += i;\n}",
+          "output": "",
+          "answer": "i++ or i += 1",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "11. Complete cube method",
+          "type": "fill-in",
+          "options": [],
+          "code": "public static int cube(int num) {\n    __________ num * num * num;\n}",
+          "output": "",
+          "answer": "return",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "12. Random uppercase letter",
+          "type": "fill-in",
+          "options": [],
+          "code": "public static char randomUpper() {\n    return (char)('A' + (char)(Math.random() * (__________)));\n}",
+          "output": "",
+          "answer": "26",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "13. Compute average",
+          "type": "fill-in",
+          "options": [],
+          "code": "public static double getAverage(double[] arr) {\n    double sum = 0;\n    for (int i = 0; i < arr.length; i++) {\n        sum += __________;\n    }\n    return __________;\n}",
+          "output": "",
+          "answer": "arr[i] (first blank), sum / arr.length (second blank)",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "14. Find maximum number in array",
+          "type": "fill-in",
+          "options": [],
+          "code": "public class Main {\n    public static void main(String[] args) {\n        int[] values = {5, 12, 8, 3, 9};\n        int max = values[0];\n        for (int i = 1; i < values.length; i++) {\n            if (________) {\n                max = values[i];\n            }\n        }\n        System.out.println(\"Maximum: \" + max);\n    }\n}",
+          "output": "",
+          "answer": "values[i] > max",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "title": "程序阅读题 (Program Reading)",
+      "type": "program-reading",
+      "questions": [
+        {
+          "title": "1. Nested For Loops",
+          "type": "program-reading",
+          "options": [],
+          "code": "for (int i = 1; i <= 2; i++) {\n    for (int j = 1; j <= 2; j++) {\n        System.out.print(\"# \");\n    }\n    System.out.println();\n}",
+          "output": "# #\n# #",
+          "answer": "",
+          "explanation": "- Outer loop runs 2 times (`i = 1`, `i = 2`)\n- Inner loop runs 2 times for each outer iteration (`j = 1`, `j = 2`)\n- `System.out.print(\"# \")` prints \"# \" without newline\n- `System.out.println()` after inner loop creates a new line\n- Result: 2 rows, each with 2 \"# \" characters",
+          "examTip": "For nested loops, trace the outer loop first, then the inner loop for each outer iteration.",
+          "stem": "",
+          "example": ""
+        },
+        {
+          "title": "2. Switch Statement with Fall-Through",
+          "type": "program-reading",
+          "options": [],
+          "code": "char grade = 'B';\nswitch (grade) {\n    case 'A':\n        System.out.print(\"Great \");\n    case 'B':\n        System.out.print(\"Good \");\n    case 'C':\n        System.out.print(\"Pass \");\n        break;\n    default:\n        System.out.print(\"Fail\");\n}",
+          "output": "Good Pass",
+          "answer": "",
+          "explanation": "- `grade = 'B'` → matches `case 'B'` → print \"Good \"\n- **No break after case 'B'!** → falls through to `case 'C'` → print \"Pass \"\n- `case 'C'` has `break` → exit switch",
+          "examTip": "Always remember to add `break` statements in switch cases unless you intentionally want fall-through behavior.",
+          "stem": "",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "title": "问答题 (Short Answer)",
+      "type": "short-answer",
+      "questions": [
+        {
+          "title": "1. What is the purpose of the break and continue keywords?",
+          "type": "short-answer",
+          "options": [],
+          "code": "",
+          "output": "",
+          "answer": "**break**:\n\n- Used in loops (`for`, `while`, `do-while`) and `switch` statements\n- Immediately **exits** the loop or switch entirely\n- Execution continues with the statement after the loop/switch\n\n**continue**:\n\n- Used only in loops\n- **Skips** the remaining statements in the current iteration\n- Immediately jumps to the next iteration of the loop\n- The loop itself continues running",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": "for (int i = 0; i < 5; i++) {\n    if (i == 2) continue;  // Skip iteration when i=2\n    if (i == 4) break;     // Exit loop when i=4\n    System.out.println(i);\n}\n// Output: 0, 1, 3"
+        },
+        {
+          "title": "2. What is method overloading?",
+          "type": "short-answer",
+          "options": [],
+          "code": "",
+          "output": "",
+          "answer": "Method overloading is a feature in Java that allows a class to have **multiple methods with the same name** but **different parameter lists**.\n\n**Key Rules**:\n\n1. **Same method name**\n2. **Different parameter list** (different number of parameters, different types, or different order of types)\n3. Return type **does not** affect overloading (two methods with same name and parameters but different return types cause a compile error)",
+          "explanation": "",
+          "examTip": "",
+          "stem": "",
+          "example": "public class Calculator {\n    int add(int a, int b) {          // Method 1: two ints\n        return a + b;\n    }\n    double add(double a, double b) { // Method 2: two doubles\n        return a + b;\n    }\n    int add(int a, int b, int c) {   // Method 3: three ints\n        return a + b + c;\n    }\n}"
+        }
+      ]
+    },
+    {
+      "title": "编程题 (Programming)",
+      "type": "programming",
+      "questions": [
+        {
+          "title": "1. Recursive Method sum(n)",
+          "type": "programming",
+          "options": [],
+          "code": "public class RecursiveSum {\n    public static int sum(int n) {\n        if (n == 1) {\n            return 1;\n        }\n        return n + sum(n - 1);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(sum(5));  // Output: 15\n        System.out.println(sum(10)); // Output: 55\n    }\n}",
+          "output": "sum(5) = 5 + sum(4)\nsum(4) = 4 + sum(3)\nsum(3) = 3 + sum(2)\nsum(2) = 2 + sum(1)\nsum(1) = 1\n       = 2 + 1 = 3\n       = 3 + 3 = 6\n       = 4 + 6 = 10\n       = 5 + 10 = 15",
+          "answer": "",
+          "explanation": "- **Base Case**: When `n == 1`, return 1 directly (the sum of 1 is 1)\n- **Recursive Case**: `sum(n) = n + sum(n - 1)` - the sum of 1 to n is n plus the sum of 1 to n-1",
+          "examTip": "Always identify the base case first in recursion, then the recursive step that reduces the problem size.",
+          "stem": "Write a recursive method `sum(n)` to compute `1 + 2 + ... + n` (e.g., `sum(5) = 15`).",
+          "example": ""
+        },
+        {
+          "title": "2. Array Statistics",
+          "type": "programming",
+          "options": [],
+          "code": "public class ArrayStatistics {\n    public static int findMin(int[] arr) {\n        int min = arr[0];\n        for (int i = 1; i < arr.length; i++) {\n            if (arr[i] < min) {\n                min = arr[i];\n            }\n        }\n        return min;\n    }\n\n    public static int countEven(int[] arr) {\n        int count = 0;\n        for (int num : arr) {\n            if (num % 2 == 0) {\n                count++;\n            }\n        }\n        return count;\n    }\n\n    public static void main(String[] args) {\n        int[] numbers = {12, 45, 7, 23, 56, 9, 34};\n        int minValue = findMin(numbers);\n        int evenCount = countEven(numbers);\n\n        System.out.println(\"Array: \" + java.util.Arrays.toString(numbers));\n        System.out.println(\"Minimum value: \" + minValue);\n        System.out.println(\"Number of even numbers: \" + evenCount);\n    }\n}",
+          "output": "Array: [12, 45, 7, 23, 56, 9, 34]\nMinimum value: 7\nNumber of even numbers: 3",
+          "answer": "",
+          "explanation": "",
+          "examTip": "Break down problems into smaller methods. Each method should have a single responsibility. Use for-each loops when you don't need the index.",
+          "stem": "Create array `{12, 45, 7, 23, 56, 9, 34}`, find the minimum value and count even numbers using methods.",
+          "example": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "java-exam-practice",
+  "version": "1.0.0",
+  "description": "Java Exam Practice Quiz Website",
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "node server.cjs",
+    "parse": "node parseExam.cjs"
+  },
+  "main": "server.cjs",
+  "type": "commonjs"
+}
